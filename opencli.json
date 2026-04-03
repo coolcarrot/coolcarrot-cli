@@ -1,0 +1,63 @@
+{
+  "name": "coolcarrot",
+  "description": "coolcarrot.best CLI - 胡宸鸣的个人网站",
+  "version": "1.0.0",
+  "commands": {
+    "announcement": {
+      "description": "获取网站公告",
+      "examples": ["coolcarrot announcement"]
+    },
+    "forum": {
+      "description": "论坛相关操作",
+      "subcommands": {
+        "list": {
+          "description": "列出论坛分类"
+        },
+        "category": {
+          "description": "查看分类详情",
+          "args": ["id"]
+        },
+        "topic": {
+          "description": "查看帖子详情",
+          "args": ["id"]
+        },
+        "search": {
+          "description": "搜索论坛",
+          "args": ["query"]
+        }
+      }
+    },
+    "games": {
+      "description": "游戏中心"
+    },
+    "program": {
+      "description": "编程语言列表"
+    },
+    "dji": {
+      "description": "DJI 产品"
+    },
+    "hamster": {
+      "description": "鼠条🐹"
+    },
+    "login": {
+      "description": "登录账号",
+      "args": ["-u, --username", "-p, --password"]
+    },
+    "logout": {
+      "description": "登出账号"
+    },
+    "me": {
+      "description": "获取当前用户信息"
+    },
+    "notifications": {
+      "description": "通知列表",
+      "options": ["-l, --limit"]
+    },
+    "unread": {
+      "description": "未读通知数量"
+    },
+    "open": {
+      "description": "在浏览器中打开网站"
+    }
+  }
+}
