@@ -1,7 +1,7 @@
 # OpenCLI Adapter: coolcarrot.best
 
 ## Purpose
-Provide CLI access to coolcarrot.best (胡宸鸣的个人网站) including announcements, forum browsing, games, programming resources, user notifications, and debugging tools.
+Provide CLI access to coolcarrot.best (coolcarrot 的个人网站) including announcements, forum browsing, games, programming resources, user notifications, and debugging tools.
 
 ## Commands
 
@@ -118,4 +118,4 @@ https://coolcarrot.best
 
 ## Author
 
-coolcarrot (胡宸鸣)
+coolcarrot

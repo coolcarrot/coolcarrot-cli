@@ -1,7 +1,7 @@
 {
   "name": "@coolcarrot/opencli-coolcarrot",
   "version": "1.0.0",
-  "description": "OpenCLI adapter for coolcarrot.best - 胡宸鸣的个人网站",
+  "description": "OpenCLI adapter for coolcarrot.best - coolcarrot 的个人网站",
   "main": "dist/index.js",
   "bin": {
     "coolcarrot-cli": "./dist/cli.js"

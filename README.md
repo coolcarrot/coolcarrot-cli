@@ -1,6 +1,6 @@
 # coolcarrot.best CLI Adapter
 
-OpenCLI adapter for coolcarrot.best - 胡宸鸣的个人网站
+OpenCLI adapter for coolcarrot.best - coolcarrot 的个人网站
 
 ## Installation
 
@@ -124,4 +124,4 @@ coolcarrot debug bug all                 # 诊断所有功能
 
 ## Author
 
-coolcarrot (胡宸鸣)
+coolcarrot
